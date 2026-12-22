@@ -67,79 +67,79 @@ The global LLM evaluation, observability, and AI testing market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Chatbot Arena / FastChat (`lm-sys/FastChat`)](https://github.com/lm-sys/FastChat)** [![GitHub stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social&color=white)](https://github.com/lm-sys/FastChat/stargazers)  
+- **[Chatbot Arena / FastChat (`lm-sys/FastChat`)](https://github.com/lm-sys/FastChat)** [![GitHub_Stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social&color=white)](https://github.com/lm-sys/FastChat/stargazers)  
   Open platform for training, serving, and evaluating large language models, powering crowdsourced pairwise blind human preference voting and Elo rating computation.
 
-- **[Langfuse (`langfuse/langfuse`)](https://github.com/langfuse/langfuse)** [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
+- **[Langfuse (`langfuse/langfuse`)](https://github.com/langfuse/langfuse)** [![GitHub_Stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white)](https://github.com/langfuse/langfuse/stargazers)  
   MIT-licensed open-source LLM engineering platform uniting nested trace observability, prompt version management, dataset runs, human annotation, and automated eval scorers.
 
-- **[Promptfoo (`promptfoo/promptfoo`)](https://github.com/promptfoo/promptfoo)** [![GitHub stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
+- **[Promptfoo (`promptfoo/promptfoo`)](https://github.com/promptfoo/promptfoo)** [![GitHub_Stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social&color=white)](https://github.com/promptfoo/promptfoo/stargazers)  
   MIT-licensed CLI and local web UI for testing prompts, models, and RAG pipelines with declarative YAML assertions, side-by-side matrix comparisons, and automated LLM red-teaming.
 
-- **[Comet Opik (`comet-ml/opik`)](https://github.com/comet-ml/opik)** [![GitHub stars](https://img.shields.io/github/stars/comet-ml/opik?style=social&color=white)](https://github.com/comet-ml/opik/stargazers)  
+- **[Comet Opik (`comet-ml/opik`)](https://github.com/comet-ml/opik)** [![GitHub_Stars](https://img.shields.io/github/stars/comet-ml/opik?style=social&color=white)](https://github.com/comet-ml/opik/stargazers)  
   Apache-2.0 open-source LLM evaluation and observability platform supporting high-volume trace logging, PyTest integration, and hallucination/moderation judges.
 
-- **[DeepEval (`confident-ai/deepeval`)](https://github.com/confident-ai/deepeval)** [![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
+- **[DeepEval (`confident-ai/deepeval`)](https://github.com/confident-ai/deepeval)** [![GitHub_Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social&color=white)](https://github.com/confident-ai/deepeval/stargazers)  
   Apache-2.0 Pytest-style LLM evaluation framework offering 14+ research-backed metrics (G-Eval, faithfulness, contextual relevancy, hallucination, toxicity) for CI/CD pipelines.
 
-- **[OpenAI Evals (`openai/evals`)](https://github.com/openai/evals)** [![GitHub stars](https://img.shields.io/github/stars/openai/evals?style=social&color=white)](https://github.com/openai/evals/stargazers)  
+- **[OpenAI Evals (`openai/evals`)](https://github.com/openai/evals)** [![GitHub_Stars](https://img.shields.io/github/stars/openai/evals?style=social&color=white)](https://github.com/openai/evals/stargazers)  
   MIT-licensed registry and framework of YAML-defined model-graded and exact-match LLM benchmarks.
 
-- **[Ragas (`explodinggradients/ragas`)](https://github.com/explodinggradients/ragas)** [![GitHub stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
+- **[Ragas (`explodinggradients/ragas`)](https://github.com/explodinggradients/ragas)** [![GitHub_Stars](https://img.shields.io/github/stars/explodinggradients/ragas?style=social&color=white)](https://github.com/explodinggradients/ragas/stargazers)  
   Apache-2.0 evaluation framework purpose-built for Retrieval-Augmented Generation (RAG) and agent workflows with synthetic test-set generation and reference-free metrics.
 
-- **[EleutherAI lm-evaluation-harness (`EleutherAI/lm-evaluation-harness`)](https://github.com/EleutherAI/lm-evaluation-harness)** [![GitHub stars](https://img.shields.io/github/stars/EleutherAI/lm-evaluation-harness?style=social&color=white)](https://github.com/EleutherAI/lm-evaluation-harness/stargazers)  
+- **[EleutherAI lm-evaluation-harness (`EleutherAI/lm-evaluation-harness`)](https://github.com/EleutherAI/lm-evaluation-harness)** [![GitHub_Stars](https://img.shields.io/github/stars/EleutherAI/lm-evaluation-harness?style=social&color=white)](https://github.com/EleutherAI/lm-evaluation-harness/stargazers)  
   MIT-licensed industry-standard framework for few-shot evaluation of autoregressive language models across 60+ academic, reasoning, math, and multilingual benchmarks.
 
-- **[Arize Phoenix (`Arize-ai/phoenix`)](https://github.com/Arize-ai/phoenix)** [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
+- **[Arize Phoenix (`Arize-ai/phoenix`)](https://github.com/Arize-ai/phoenix)** [![GitHub_Stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers)  
   Open-source AI observability and evaluation platform built on OpenTelemetry enabling local/self-hosted trace inspection, RAG relevance scoring, and LLM-as-a-Judge experiments.
 
-- **[NVIDIA Garak (`NVIDIA/garak`)](https://github.com/NVIDIA/garak)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
+- **[NVIDIA Garak (`NVIDIA/garak`)](https://github.com/NVIDIA/garak)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/garak?style=social&color=white)](https://github.com/NVIDIA/garak/stargazers)  
   Apache-2.0 LLM vulnerability scanner probing foundation models and endpoints for jailbreaks, prompt injection, data leakage, and hallucination failure modes.
 
-- **[OpenCompass (`open-compass/opencompass`)](https://github.com/open-compass/opencompass)** [![GitHub stars](https://img.shields.io/github/stars/open-compass/opencompass?style=social&color=white)](https://github.com/open-compass/opencompass/stargazers)  
+- **[OpenCompass (`open-compass/opencompass`)](https://github.com/open-compass/opencompass)** [![GitHub_Stars](https://img.shields.io/github/stars/open-compass/opencompass?style=social&color=white)](https://github.com/open-compass/opencompass/stargazers)  
   Apache-2.0 comprehensive LLM and multimodal evaluation platform supporting 100+ benchmarks, distributed GPU evaluation, and needle-in-a-haystack long-context tests.
 
-- **[Guardrails AI (`guardrails-ai/guardrails`)](https://github.com/guardrails-ai/guardrails)** [![GitHub stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
+- **[Guardrails AI (`guardrails-ai/guardrails`)](https://github.com/guardrails-ai/guardrails)** [![GitHub_Stars](https://img.shields.io/github/stars/guardrails-ai/guardrails?style=social&color=white)](https://github.com/guardrails-ai/guardrails/stargazers)  
   Apache-2.0 Python framework for adding structural, type, and quality validation guardrails to LLM inputs and outputs.
 
-- **[SWE-agent / SWE-bench (`princeton-nlp/SWE-bench`)](https://github.com/princeton-nlp/SWE-bench)** [![GitHub stars](https://img.shields.io/github/stars/princeton-nlp/SWE-bench?style=social&color=white)](https://github.com/princeton-nlp/SWE-bench/stargazers)  
+- **[SWE-agent / SWE-bench (`princeton-nlp/SWE-bench`)](https://github.com/princeton-nlp/SWE-bench)** [![GitHub_Stars](https://img.shields.io/github/stars/princeton-nlp/SWE-bench?style=social&color=white)](https://github.com/princeton-nlp/SWE-bench/stargazers)  
   MIT-licensed software engineering benchmark evaluating autonomous coding agents on resolving real-world GitHub issues across popular Python repositories.
 
-- **[Helicone (`Helicone/helicone`)](https://github.com/Helicone/helicone)** [![GitHub stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers)  
+- **[Helicone (`Helicone/helicone`)](https://github.com/Helicone/helicone)** [![GitHub_Stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers)  
   Apache-2.0 open-source LLM observability, caching, and evaluation proxy for monitoring latency, costs, and prompt performance.
 
-- **[Giskard (`Giskard-AI/giskard`)](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard (`Giskard-AI/giskard`)](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Apache-2.0 automated testing and vulnerability scanning library for LLMs and RAG agents detecting hallucinations, prompt injections, PII leakage, and bias.
 
-- **[Agenta (`Agenta-AI/agenta`)](https://github.com/Agenta-AI/agenta)** [![GitHub stars](https://img.shields.io/github/stars/Agenta-AI/agenta?style=social&color=white)](https://github.com/Agenta-AI/agenta/stargazers)  
+- **[Agenta (`Agenta-AI/agenta`)](https://github.com/Agenta-AI/agenta)** [![GitHub_Stars](https://img.shields.io/github/stars/Agenta-AI/agenta?style=social&color=white)](https://github.com/Agenta-AI/agenta/stargazers)  
   MIT-licensed open-source LLMOps prompt playground, human annotation UI, and automated evaluation workflow platform.
 
-- **[TruLens (`truera/trulens`)](https://github.com/truera/trulens)** [![GitHub stars](https://img.shields.io/github/stars/truera/trulens?style=social&color=white)](https://github.com/truera/trulens/stargazers)  
+- **[TruLens (`truera/trulens`)](https://github.com/truera/trulens)** [![GitHub_Stars](https://img.shields.io/github/stars/truera/trulens?style=social&color=white)](https://github.com/truera/trulens/stargazers)  
   MIT-licensed evaluation and tracking toolkit measuring the RAG Triad (context relevance, groundedness, answer relevance) and agentic trajectories via programmable feedback functions.
 
-- **[Inspect AI (`UKGovernmentBEIS/inspect_ai`)](https://github.com/UKGovernmentBEIS/inspect_ai)** [![GitHub stars](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?style=social&color=white)](https://github.com/UKGovernmentBEIS/inspect_ai/stargazers)  
+- **[Inspect AI (`UKGovernmentBEIS/inspect_ai`)](https://github.com/UKGovernmentBEIS/inspect_ai)** [![GitHub_Stars](https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?style=social&color=white)](https://github.com/UKGovernmentBEIS/inspect_ai/stargazers)  
   MIT-licensed open-source framework created by the UK AI Safety Institute for evaluating LLM capabilities, agentic tool use, coding sandboxes, and safety risks.
 
-- **[Stanford HELM (`stanford-crfm/helm`)](https://github.com/stanford-crfm/helm)** [![GitHub stars](https://img.shields.io/github/stars/stanford-crfm/helm?style=social&color=white)](https://github.com/stanford-crfm/helm/stargazers)  
+- **[Stanford HELM (`stanford-crfm/helm`)](https://github.com/stanford-crfm/helm)** [![GitHub_Stars](https://img.shields.io/github/stars/stanford-crfm/helm?style=social&color=white)](https://github.com/stanford-crfm/helm/stargazers)  
   Apache-2.0 Holistic Evaluation of Language Models framework assessing foundation models across accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency.
 
-- **[Lighteval (`huggingface/lighteval`)](https://github.com/huggingface/lighteval)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/lighteval?style=social&color=white)](https://github.com/huggingface/lighteval/stargazers)  
+- **[Lighteval (`huggingface/lighteval`)](https://github.com/huggingface/lighteval)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/lighteval?style=social&color=white)](https://github.com/huggingface/lighteval/stargazers)  
   Apache-2.0 lightweight all-in-one evaluation suite by Hugging Face powering the Open LLM Leaderboard with vLLM, TGI, Accelerate, and custom task support.
 
-- **[UpTrain (`uptrain-ai/uptrain`)](https://github.com/uptrain-ai/uptrain)** [![GitHub stars](https://img.shields.io/github/stars/uptrain-ai/uptrain?style=social&color=white)](https://github.com/uptrain-ai/uptrain/stargazers)  
+- **[UpTrain (`uptrain-ai/uptrain`)](https://github.com/uptrain-ai/uptrain)** [![GitHub_Stars](https://img.shields.io/github/stars/uptrain-ai/uptrain?style=social&color=white)](https://github.com/uptrain-ai/uptrain/stargazers)  
   Apache-2.0 open-source framework providing 20+ preconfigured checks for evaluating RAG accuracy, context utilization, tone, and code correctness.
 
-- **[EvalPlus (`evalplus/evalplus`)](https://github.com/evalplus/evalplus)** [![GitHub stars](https://img.shields.io/github/stars/evalplus/evalplus?style=social&color=white)](https://github.com/evalplus/evalplus/stargazers)  
+- **[EvalPlus (`evalplus/evalplus`)](https://github.com/evalplus/evalplus)** [![GitHub_Stars](https://img.shields.io/github/stars/evalplus/evalplus?style=social&color=white)](https://github.com/evalplus/evalplus/stargazers)  
   Apache-2.0 rigorous code-generation benchmarking framework extending HumanEval and MBPP with 80x more edge-case test inputs to expose brittle LLM code synthesis.
 
-- **[Weights & Biases Weave (`wandb/weave`)](https://github.com/wandb/weave)** [![GitHub stars](https://img.shields.io/github/stars/wandb/weave?style=social&color=white)](https://github.com/wandb/weave/stargazers)  
+- **[Weights & Biases Weave (`wandb/weave`)](https://github.com/wandb/weave)** [![GitHub_Stars](https://img.shields.io/github/stars/wandb/weave?style=social&color=white)](https://github.com/wandb/weave/stargazers)  
   Apache-2.0 lightweight toolkit for tracking, evaluating, and debugging LLM applications with versioned datasets and scorers.
 
-- **[Autoevals (`braintrustdata/autoevals`)](https://github.com/braintrustdata/autoevals)** [![GitHub stars](https://img.shields.io/github/stars/braintrustdata/autoevals?style=social&color=white)](https://github.com/braintrustdata/autoevals/stargazers)  
+- **[Autoevals (`braintrustdata/autoevals`)](https://github.com/braintrustdata/autoevals)** [![GitHub_Stars](https://img.shields.io/github/stars/braintrustdata/autoevals?style=social&color=white)](https://github.com/braintrustdata/autoevals/stargazers)  
   Apache-2.0 standalone TypeScript and Python scoring functions (Factuality, ClosedQA, Levenshtein, Embedding similarity).
 
-- **[PyRIT (`Azure/PyRIT`)](https://github.com/Azure/PyRIT)** [![GitHub stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
+- **[PyRIT (`Azure/PyRIT`)](https://github.com/Azure/PyRIT)** [![GitHub_Stars](https://img.shields.io/github/stars/Azure/PyRIT?style=social&color=white)](https://github.com/Azure/PyRIT/stargazers)  
   MIT-licensed Python Risk Identification Tool by Microsoft automating multi-turn adversarial red-teaming of generative AI systems.
 
 
