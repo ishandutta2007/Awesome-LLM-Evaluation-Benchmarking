@@ -67,6 +67,9 @@ The global LLM evaluation, observability, and AI testing market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
+- **[NeoMundi AI Behavior Cartography](https://github.com/neomundi-io/ai-behavior-cartography)** [![GitHub_Stars](https://img.shields.io/github/stars/neomundi-io/ai-behavior-cartography?style=social&color=white)](https://github.com/neomundi-io/ai-behavior-cartography/stargazers)  
+  Apache-2.0 evaluation repository documenting a reproducible TruthfulQA protocol, double-judge checks, and public results for pseudonymous AI profiles.
+
 - **[Chatbot Arena / FastChat (`lm-sys/FastChat`)](https://github.com/lm-sys/FastChat)** [![GitHub_Stars](https://img.shields.io/github/stars/lm-sys/FastChat?style=social&color=white)](https://github.com/lm-sys/FastChat/stargazers)  
   Open platform for training, serving, and evaluating large language models, powering crowdsourced pairwise blind human preference voting and Elo rating computation.
 
